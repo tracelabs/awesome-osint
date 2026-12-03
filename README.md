@@ -108,6 +108,8 @@ Please take a quick gander at the [contributing guidelines](https://github.com/t
 ## 🌐 Domain/IP/Infrastructure
 *Search engines and tools for investigating internet infrastructure.*  
 
+- [ARIN RDAP IP and Org Lookup MCP](https://github.com/theluckystrike/arin-rdap-ip-org-lookup-mcp) – Free open-source MCP server for querying ARIN RDAP IP allocations, ASN records, and organization ownership.  
+
 - [Shodan](https://www.shodan.io/) – Search engine for internet-connected devices.  
 - [Censys](https://censys.com/) – Internet-wide scanning and intelligence platform.  
 
