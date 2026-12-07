@@ -39,6 +39,7 @@ Please take a quick gander at the [contributing guidelines](https://github.com/t
 
 - [Buster](https://github.com/sham00n/buster) – Advanced tool for email reconnaissance.  
 - [Have I Been Pwned](https://haveibeenpwned.com/) – Check if an email address has been exposed in a data breach.  
+- [SpecStream](https://specstream.ai) – Live web search, extraction, and 887M+ public register entity lookup API covering companies, domains, sanctions, and official records with source URLs.
 
 ---
 
