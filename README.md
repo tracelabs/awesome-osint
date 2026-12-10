@@ -83,7 +83,8 @@ Please take a quick gander at the [contributing guidelines](https://github.com/t
 - [Yandex Images](https://yandex.com/images/) – Alternative reverse image search with strong face-recognition capabilities.
 - [Surfface](https://surfface.com/) – Face search and people finder that indexes social profiles and other public media.
 - [ExifTool](https://exiftool.org/) – Extract metadata (EXIF, GPS, timestamps) from photos and videos.  
-- [Jimpl EXIF Viewer](https://jimpl.com/) – Simple online tool for checking image metadata (no install required).  
+- [Jimpl EXIF Viewer](https://jimpl.com/) – Simple online tool for checking image metadata (no install required).
+- [RemoveDog Metadata Inspector](https://remove.dog/tools/metadata-inspector) – Free browser-local, zero-upload inspector for EXIF, GPS, XMP, IPTC DigitalSourceType, PNG prompt chunks, and C2PA container markers (MIT parser).  
 - [FFmpeg](https://ffmpeg.org/) – Multimedia framework for extracting and processing video/audio.  
 
 ---
