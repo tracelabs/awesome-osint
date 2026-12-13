@@ -64,6 +64,7 @@ Please take a quick gander at the [contributing guidelines](https://github.com/t
 *Tools for gathering OSINT from popular social media platforms.*  
 
 - [Instaloader](https://instaloader.github.io/) – Download Instagram photos, videos, captions, and metadata.  
+- [TeleTraff Free Telegram Tools](https://teletraff.com/en/telegram-tools) – Free web utilities for Telegram account health/spamblock checks, ID registration-age estimation, proxy verification, and public channel discovery.  
 
 ---
 
