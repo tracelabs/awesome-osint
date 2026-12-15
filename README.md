@@ -110,6 +110,7 @@ Please take a quick gander at the [contributing guidelines](https://github.com/t
 
 - [Shodan](https://www.shodan.io/) – Search engine for internet-connected devices.  
 - [Censys](https://censys.com/) – Internet-wide scanning and intelligence platform.  
+- [Proofile Free Scam & Domain-Age Checker](https://proofile.ai/scam-checker) - 100% free, zero-signup live RDAP domain registration age, Wayback Machine archive longevity, and public handle checker.  
 
 ---
 
