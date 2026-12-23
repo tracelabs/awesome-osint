@@ -45,6 +45,7 @@ Please take a quick gander at the [contributing guidelines](https://github.com/t
 ## 🔍 Multi Search
 *Tools that perform searches over multiple sources (social media, domains, IPs, phone numbers, etc).*  
 
+- [Lattice](https://github.com/condusing/Lattice) – Self-hosted OSINT workbench that runs username, email, phone, IP/domain and image lookups and correlates the results.  
 - [Maltego](https://www.maltego.com) – Provides a library of transforms for OSINT discovery and visualizes information in graph format for link analysis.  
 - [SpiderFoot](https://github.com/smicallef/spiderfoot) – Automates the collection of OSINT to find everything possible about a target.  
 
