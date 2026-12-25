@@ -110,6 +110,7 @@ Please take a quick gander at the [contributing guidelines](https://github.com/t
 
 - [Shodan](https://www.shodan.io/) – Search engine for internet-connected devices.  
 - [Censys](https://censys.com/) – Internet-wide scanning and intelligence platform.  
+- [NyxGuard](https://platform.nyxsynth.com/nyxguard) - Free live TLS and post-quantum readiness scanner inspecting domain X.509 certificates and cipher suites with CycloneDX 1.6 CBOM JSON export.
 
 ---
 
