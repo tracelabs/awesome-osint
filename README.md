@@ -63,7 +63,8 @@ Please take a quick gander at the [contributing guidelines](https://github.com/t
 ## 📱 Social Media
 *Tools for gathering OSINT from popular social media platforms.*  
 
-- [Instaloader](https://instaloader.github.io/) – Download Instagram photos, videos, captions, and metadata.  
+- [Instaloader](https://instaloader.github.io/) – Download Instagram photos, videos, captions, and metadata.
+- [x-snowflake-wayback-kit](https://github.com/liuyan-wjy/x-snowflake-wayback-kit) – Free MIT JavaScript CLI and library for decoding 64-bit X (Twitter) Snowflake timestamps and querying Wayback Machine CDX captures across twitter.com, x.com, and mobile.twitter.com.  
 
 ---
 
