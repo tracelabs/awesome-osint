@@ -72,6 +72,7 @@ Please take a quick gander at the [contributing guidelines](https://github.com/t
 
 - [PhoneInfoga](https://github.com/sundowndev/phoneinfoga) – Information gathering framework for phone numbers.  
 - [Truecaller](https://www.truecaller.com/) – Caller ID and spam lookup service (commercial).  
+- [WhoseNo](https://www.whoseno.com/) – Free reverse phone lookup showing user-submitted spam and scam reports.  
 
 ---
 
