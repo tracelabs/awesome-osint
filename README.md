@@ -84,6 +84,7 @@ Please take a quick gander at the [contributing guidelines](https://github.com/t
 - [Surfface](https://surfface.com/) – Face search and people finder that indexes social profiles and other public media.
 - [ExifTool](https://exiftool.org/) – Extract metadata (EXIF, GPS, timestamps) from photos and videos.  
 - [Jimpl EXIF Viewer](https://jimpl.com/) – Simple online tool for checking image metadata (no install required).  
+- [LocalMetaClean Video Metadata Viewer](https://localmetaclean.com/video-metadata-viewer/) – Inspect hidden MP4, MOV, and M4V metadata (GPS coordinates, camera tags, timestamps, QuickTime atoms, and XMP/C2PA boxes) locally in the browser with zero uploads.  
 - [FFmpeg](https://ffmpeg.org/) – Multimedia framework for extracting and processing video/audio.  
 
 ---
